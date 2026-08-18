@@ -1,3 +1,5 @@
+
+
 # Resume Mixer
 
 Resume Mixer 是一个eino + deepseek 智能简历生成工具，可以根据不同的职位描述和候选人经历模块，自动生成定制化的简历。它通过分析职位要求与候选人背景的匹配度，提供改进建议，并生成针对特定职位的优化简历。
@@ -44,7 +46,7 @@ Resume Mixer 是一个eino + deepseek 智能简历生成工具，可以根据不
 2. 配置环境变量：
    ```bash
    cp .env.example .env
-   # 编辑 .env 文件，填入您的 API 密钥
+   # 编辑 .env 文件，填入 DEEPSEEK_API_KEY
    ```
 
 3. 运行程序：
